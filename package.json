@@ -1,0 +1,16 @@
+{
+  "name": "devops-app",
+  "version": "1.0.0",
+  "description": "Aplicacion basica para laboratorio CI CD",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo Build completado correctamente",
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
